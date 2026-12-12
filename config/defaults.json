@@ -1,0 +1,11 @@
+{
+  "db_path": ":memory:",
+  "snapshot_path": null,
+  "cutoff_ts": 100000.0,
+  "micro_batch_size": 4,
+  "learning_rate": "0.015",
+  "decay_beta": "0.80",
+  "max_grad_norm": "5.0",
+  "winsor_fraction": 0.10,
+  "hard_astringency_limit": 6.5
+}
